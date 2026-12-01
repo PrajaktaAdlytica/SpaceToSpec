@@ -16,7 +16,7 @@ export function NewsPage({ article }) {
       {article ? <article className="news-article">
         <p className="eyebrow">Company announcement · <time dateTime="2026-02-13">13. 2. 2026</time></p>
         <h2>Funding for commercial furniture specification.</h2>
-        <p>Praha, Czechia — SpaceToSpec announces US$525,000 in funding from RedQueen Fund, dated 13 February 2026.</p>
+        <p>Praha, Czechia — SpaceToSpec announces US$525,000 in funding from RedQueen Fund, dated 13. 2. 2026.</p>
         <p>SpaceToSpec helps commercial furniture manufacturers and dealers trace how a revised room plan changes a furniture specification. The workflow connects floor plan dimensions, manufacturer compatibility rules and the components required for a reviewed order.</p>
         <h3>From a revised plan to a reviewed parts list.</h3>
         <p>The suite comprises Floor Plan Capture, Furniture Configurator, Bill of Materials Comparison and Specification Export. Bill of Materials Comparison is the initial paid evaluation module. It shows proposed additions, removals and quantity changes beside their drawing and catalog evidence.</p>

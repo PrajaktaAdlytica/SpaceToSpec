@@ -42,7 +42,7 @@ export function ExamplePage() {
   return <><PageHero page={pages[examplePath]} />
     <section className="chapter paper"><div className="bound story-list">
       <StoryBlock row={['The drawing and the rule.', 'Sheet A-201 Rev B moves the partition inward 200 mm. Keeping six desks leaves 850 mm. The fictional CL-04 rule requires 1,000 mm at this location.', 'clearance', ['See the source in the workbench', casePath+'#sources']]} />
-      <StoryBlock index={1} row={['The reviewed finding.', 'The five-desk arrangement restores 1,450 mm. Rule CON-12 removes the shared splice and requires a left and right end fitting. Mira Vale recorded the fictional reviewed example on 24 November 2026.', 'review']} />
+      <StoryBlock index={1} row={['The reviewed finding.', 'The five-desk arrangement restores 1,450 mm. Rule CON-12 removes the shared splice and requires a left and right end fitting. Mira Vale recorded the fictional reviewed example on 24. 11. 2026.', 'review']} />
     </div></section>
     <section className="chapter matcha-chapter" id="sample-record"><div className="bound">
       <div className="chapter-intro"><SectionHeading name={simulation} title="Download the reviewed comparison record." /><Chip>Reviewed example · STS-DEMO-017</Chip></div>
@@ -76,7 +76,7 @@ export function ScorecardPage() {
 export function SourcesPage() {
   return <><PageHero page={pages['/resources/sources']} />
     <section className="chapter paper"><div className="bound">
-      <SectionHeading name="Research reviewed 27 November 2026" title="Primary market references."><p>These references describe existing products. The proposed SpaceToSpec evaluation tests accuracy, fit and integration alongside a participating team’s actual workflow.</p></SectionHeading>
+      <SectionHeading name="Research reviewed 27. 11. 2026" title="Primary market references."><p>These references describe existing products. The proposed SpaceToSpec evaluation tests accuracy, fit and integration alongside a participating team’s actual workflow.</p></SectionHeading>
       <div className="source-reference-list">{sources.map(([title,description,href]) => <article data-reveal="up" key={href}><FileText size={25} weight="light" aria-hidden="true" /><div><h3>{title}</h3><p>{description}</p></div><a className="text-link" href={href}>Read source<ArrowUpRight size={15} aria-hidden="true" /></a></article>)}</div>
     </div></section>
     <Closing primary={['View the evaluation scorecard',scorePath]} secondary={['Explore the fictional demo','/demo']} />

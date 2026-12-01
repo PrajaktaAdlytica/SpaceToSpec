@@ -180,7 +180,7 @@ export function BuyerAccount() {
     <section className="chapter paper"><div className="bound">
       <SectionHeading title="Evaluation record." />
       <div className="account-grid"><dl className="account-fields">{accountFields.map(([label,value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
-      <div className="account-activity"><h3>Activity</h3><p><CheckCircle size={19} aria-hidden="true" />Named reviewer added · 21 Nov 2026</p><p><CheckCircle size={19} aria-hidden="true" />Evaluation scope drafted · 23 Nov 2026</p><Chip tone="peach">Pending sponsor authorization</Chip><QualificationPanel /></div></div>
+      <div className="account-activity"><h3>Activity</h3><p><CheckCircle size={19} aria-hidden="true" />Named reviewer added · 21. 11. 2026</p><p><CheckCircle size={19} aria-hidden="true" />Evaluation scope drafted · 23. 11. 2026</p><Chip tone="peach">Pending sponsor authorization</Chip><QualificationPanel /></div></div>
     </div></section>
     <section className="chapter matcha-chapter"><div className="bound"><SectionHeading name={simulation} title="Case queue." /><CaseTiles /></div></section>
   </>;

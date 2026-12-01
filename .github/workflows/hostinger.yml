@@ -17,6 +17,7 @@ jobs:
       - run: npm run build && npm run test:sites
       - name: Publish compiled site
         run: |
+          node -e 'require("fs").writeFileSync("dist/client/version.json", JSON.stringify({commit:process.env.GITHUB_SHA}))'
           cd dist/client
           git init -b hostinger
           git config user.name "github-actions[bot]"

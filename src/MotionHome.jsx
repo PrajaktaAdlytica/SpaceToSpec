@@ -14,8 +14,8 @@ gsap.registerPlugin(ScrollTrigger);
 const headerHeight = () => document.querySelector('.topbar').offsetHeight;
 
 const steps = [
-  { key: 'original', tab: 'Original plan', revision: 'Rev A · 18 Nov 2026', title: 'Start with six desks.', detail: 'In the original plan, the end desk leaves a 1,050 mm aisle. The six-desk configuration clears the project rule.', value: '1,050', stat: 'Original aisle clearance', interval: 0.08 },
-  { key: 'revision', tab: 'Partition move', revision: 'Rev B · 20 Nov 2026', title: 'The partition moves in.', detail: 'The revised drawing moves the partition 200 mm inward. The six desks still fit in the room. The aisle shrinks to 850 mm.', value: '850', stat: 'Revised aisle clearance', interval: 0.35 },
+  { key: 'original', tab: 'Original plan', revision: 'Rev A · 18. 11. 2026', title: 'Start with six desks.', detail: 'In the original plan, the end desk leaves a 1,050 mm aisle. The six-desk configuration clears the project rule.', value: '1,050', stat: 'Original aisle clearance', interval: 0.08 },
+  { key: 'revision', tab: 'Partition move', revision: 'Rev B · 20. 11. 2026', title: 'The partition moves in.', detail: 'The revised drawing moves the partition 200 mm inward. The six desks still fit in the room. The aisle shrinks to 850 mm.', value: '850', stat: 'Revised aisle clearance', interval: 0.35 },
   { key: 'rule', tab: 'Clearance rule', revision: 'Catalog v1.4 · CL-04', title: 'The aisle is too narrow.', detail: 'The project’s approved catalog rule requires 1,000 mm here. The retained layout falls 150 mm short.', value: '150', stat: 'Below the required clearance', interval: 0.59 },
   { key: 'parts', tab: 'Parts change', revision: 'Proposed configuration', title: 'Change the kit.', detail: 'Removing the end desk restores the aisle to 1,450 mm. The shared splice comes out, and two new end fittings enter the parts list.', value: '1,450', stat: 'Proposed aisle clearance', interval: 0.91 },
 ];
@@ -242,7 +242,7 @@ export function MotionHome({ motionOff }) {
                 <div className="source-thumb">
                   <Plan frame={frameAt(1)} view="detail" mode="paper" description="Detail from fictional revised drawing A-201." />
                 </div>
-                <div className="source-bottom"><strong>Sheet A-201</strong><span>Rev B · 20 Nov 2026</span></div>
+                <div className="source-bottom"><strong>Sheet A-201</strong><span>Rev B · 20. 11. 2026</span></div>
               </div>
             </div>
             <div className="hero-intro" id="hero-story">

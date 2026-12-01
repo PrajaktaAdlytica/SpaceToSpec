@@ -193,7 +193,7 @@ export function Art({ kind, compact = false, priority = false }) {
     {(kind === 'plan' || open) && <>
       <figcaption><Scan size={16} aria-hidden="true" />{open ? 'A-104 · Revised drawing' : 'A-201 · Revised plan'}<span>{simulation}</span></figcaption>
       <Plan frame={frameAt(1)} mode="paper" view={open ? 'unknown' : 'corridor'} description={open ? 'Fictional floor plan crop near a column. The clearance dimension is unreadable.' : 'Fictional plan crop showing the 850 millimeter aisle beside the revised partition.'} />
-      <div className="art-caption">{open ? <Chip tone="peach">Awaiting authoritative dimension</Chip> : <><Chip tone="blue">Rev B · 20 Nov 2026</Chip><span>850 mm measured at end bay</span></>}</div>
+      <div className="art-caption">{open ? <Chip tone="peach">Awaiting authoritative dimension</Chip> : <><Chip tone="blue">Rev B · 20. 11. 2026</Chip><span>850 mm measured at end bay</span></>}</div>
     </>}
     {kind === 'delta' && <>
       <figcaption><ClipboardText size={17} aria-hidden="true" />Order impact<span>{simulation}</span></figcaption>

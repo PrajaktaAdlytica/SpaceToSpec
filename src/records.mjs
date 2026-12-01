@@ -7,7 +7,7 @@ export const parts = [
   { key: 'right', name: 'Right end connector', id: 'L-END-R', before: 0, after: 1, rule: 'CON-12', reason: 'The remaining right edge requires its own end fitting.' },
 ];
 
-const catalog = { id: 'STS-CAT-04', title: 'Lattice Works Series L', version: 'v1.4', date: '12 November 2026', kind: 'Catalog rule', evidence: 'CL-04 requires 1,000 mm at this condition. CON-12 uses distinct left and right end fittings when the shared splice no longer applies.' };
+const catalog = { id: 'STS-CAT-04', title: 'Lattice Works Series L', version: 'v1.4', date: '12. 11. 2026', kind: 'Catalog rule', evidence: 'CL-04 requires 1,000 mm at this condition. CON-12 uses distinct left and right end fittings when the shared splice no longer applies.' };
 export const cases = {
   partition: {
     id: 'STS-DEMO-017', title: 'Alderbank Annex', subtitle: 'Partition revision', route: '/demo/partition-revision',
@@ -15,11 +15,11 @@ export const cases = {
     finding: 'The revised aisle is 850 mm with the original kit. Removing the end desk restores a 1,450 mm aisle and requires two new end fittings.',
     gap: 'None in the fictional comparison. Site dimensions, availability and clearance require specifier confirmation.',
     sources: [
-      { id: 'STS-FP-017-A', title: 'Level 2 plan, A-201', version: 'Rev A', date: '18 November 2026', kind: 'Previous drawing', evidence: 'Six desk positions and a 1,050 mm clear aisle.' },
-      { id: 'STS-FP-017-B', title: 'Level 2 plan, A-201', version: 'Rev B', date: '20 November 2026', kind: 'Revised drawing', evidence: 'Partition shifts inward 200 mm. Retaining all six desks leaves 850 mm at the pinch point.' },
+      { id: 'STS-FP-017-A', title: 'Level 2 plan, A-201', version: 'Rev A', date: '18. 11. 2026', kind: 'Previous drawing', evidence: 'Six desk positions and a 1,050 mm clear aisle.' },
+      { id: 'STS-FP-017-B', title: 'Level 2 plan, A-201', version: 'Rev B', date: '20. 11. 2026', kind: 'Revised drawing', evidence: 'Partition shifts inward 200 mm. Retaining all six desks leaves 850 mm at the pinch point.' },
       catalog,
-      { id: 'STS-SITE-017', title: 'Site dimension note', version: 'Site note', date: '21 November 2026', kind: 'Dimension note', evidence: 'Confirms the revised partition position. Removing the 600 mm-deep end desk restores 1,450 mm of clearance.' },
-      { id: 'STS-BOM-017-A', title: 'Previous parts list', version: 'Rev A', date: '18 November 2026', kind: 'Parts list', evidence: 'Baseline quantities for the four affected order lines.' },
+      { id: 'STS-SITE-017', title: 'Site dimension note', version: 'Site note', date: '21. 11. 2026', kind: 'Dimension note', evidence: 'Confirms the revised partition position. Removing the 600 mm-deep end desk restores 1,450 mm of clearance.' },
+      { id: 'STS-BOM-017-A', title: 'Previous parts list', version: 'Rev A', date: '18. 11. 2026', kind: 'Parts list', evidence: 'Baseline quantities for the four affected order lines.' },
     ],
   },
   incomplete: {
@@ -28,8 +28,8 @@ export const cases = {
     finding: 'A clearance change may affect an end bay. Exact width and parts changes remain unresolved.',
     gap: 'The clear width dimension is unreadable and the revised crop has no scale mark.',
     sources: [
-      { id: 'STS-FP-024-A', title: 'Open office, A-104', version: 'Rev A', date: '17 November 2026', kind: 'Previous drawing', evidence: 'Shows the original column-to-desk clearance.' },
-      { id: 'STS-FP-024-B', title: 'Open office, A-104', version: 'Rev B', date: '22 November 2026', kind: 'Revised drawing', evidence: 'The column-to-desk dimension is unreadable and the crop has no scale reference.' },
+      { id: 'STS-FP-024-A', title: 'Open office, A-104', version: 'Rev A', date: '17. 11. 2026', kind: 'Previous drawing', evidence: 'Shows the original column-to-desk clearance.' },
+      { id: 'STS-FP-024-B', title: 'Open office, A-104', version: 'Rev B', date: '22. 11. 2026', kind: 'Revised drawing', evidence: 'The column-to-desk dimension is unreadable and the crop has no scale reference.' },
       catalog,
     ],
   },
