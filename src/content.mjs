@@ -107,7 +107,7 @@ export const faq = [
 
 export const pricing = [
   { name: 'Paid evaluation', price: 'Scoped quote', note: 'One manufacturer catalog and a defined comparison protocol. Scope and fee agreed during discovery.' },
-  { name: 'Annual dealer-group license', price: '$30,000 per year', note: 'Proposed commercial model. This is the planning estimate under evaluation.' },
+  { name: 'Annual dealer-group license', price: '30 000 CZK per year', note: 'Proposed commercial model. This is the planning estimate under evaluation.' },
   { name: 'Catalog publishing add-on', price: 'Quoted separately', note: 'Proposed scope for authorized rule publishing and maintenance.' },
 ];
 
@@ -138,6 +138,8 @@ export const scoreRows = [
 ];
 
 export const pages = {
+  '/news': { name: 'News', title: 'News from SpaceToSpec.', intro: 'Company announcements from our team in Praha, Czechia.', visual: 'office' },
+  '/news/redqueen-fund-investment': { name: 'RedQueen Fund investment', title: 'SpaceToSpec announces US$525,000 in funding from RedQueen Fund.', intro: '13. 2. 2026 · Praha, Czechia', visual: 'office' },
   '/platform': { name: 'Platform', title: 'Follow a room revision through to the specification.', intro: 'Bring drawing revisions and approved catalog rules into a shared record. SpaceToSpec is designed to help teams identify probable changes, review the evidence behind them and prepare the approved scope for handoff.', visual: 'workflow', primary: ['Inspect the comparison', casePath], secondary: pilot, sections: [
     ['Four stages, one record.', 'Floor Plan Capture establishes the drawing geometry. Furniture Configurator checks the furniture kit. Bill of Materials Comparison surfaces the changed order lines. Specification Export carries the reviewed decisions and open issues forward.', 'workflow'],
     ['Each change has a source.', 'The workbench keeps versioned plans, rule references, proposed quantities and reviewer decisions together.', 'workbench'],
@@ -146,7 +148,7 @@ export const pages = {
   ] },
   '/solutions': { name: 'Solutions', title: 'Where a room revision becomes a specification decision.', intro: 'Follow the roles that review the drawing, maintain the catalog and prepare the handoff.', visual: 'plan', primary: ['Choose your workflow', '#workflows'] },
   '/demo': { name: 'Demo', title: 'See what happens after a partition moves.', intro: 'Compare plan versions and inspect the catalog rule. Rehearse a reviewer decision or see how the workbench handles incomplete evidence.', visual: 'workbench', primary: ['Open the partition case', casePath], secondary: ['Simulated buyer account', '/demo/buyer-account'] },
-  '/pricing': { name: 'Pricing', title: 'Begin with a one-catalog paid evaluation.', intro: 'Scope the data access, reviewer time and comparison deliverable during discovery. The annual dealer-group price hypothesis is $30,000, with catalog publishing quoted separately.', visual: 'pricing', primary: pilot },
+  '/pricing': { name: 'Pricing', title: 'Begin with a one-catalog paid evaluation.', intro: 'Scope the data access, reviewer time and comparison deliverable during discovery. The annual dealer-group price hypothesis is 30 000 CZK, with catalog publishing quoted separately.', visual: 'pricing', primary: pilot },
   '/pilot': { name: 'Paid pilot', title: 'Request a paid evaluation.', intro: 'Tell us about the last revision your team reconciled. Bring the people who own the budget, records and final review.', visual: 'intake', primary: ['Request a paid pilot', '#pilot-form'], secondary: ['See the evaluation scorecard', scorePath] },
   '/resources': { name: 'Resources', title: 'Inspect the decision and how we would measure it.', intro: 'Download the annotated fictional example, read the evaluation scorecard or check the market references.', visual: 'export', primary: ['Open the annotated example', examplePath] },
   [examplePath]: { name: 'Annotated example', title: 'One partition change, four affected order lines.', intro: 'Follow the clearance rule to one removed desk, one removed shared connector and two new termination connectors.', visual: 'plan', primary: ['Download sample comparison record', '#sample-record'], secondary: ['Inspect the fictional case', casePath] },

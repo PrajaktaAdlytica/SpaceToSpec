@@ -294,3 +294,19 @@
   transform-origin: left;
   background: #335840;
 }
+
+.funding-announcement { background: #e5edd6; color: #21362c; border-bottom: 1px solid #bac7aa; }
+.funding-announcement > a { max-width:1320px; margin:auto; padding:12px 28px; display:flex; justify-content:center; align-items:center; gap:18px; font-size:13px; text-decoration:none; }
+.funding-announcement a > span:last-child { display:inline-flex; gap:7px; align-items:center; text-decoration:underline; text-underline-offset:3px; }
+.funding-announcement a:hover { background:#d9e6c5; }
+.company-address { font-style:normal; font-size:14px; line-height:1.6; margin-bottom:12px; color:#d5e0ce; }
+.company-email { overflow-wrap:anywhere; }
+.news-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(220px,.7fr); gap:60px; align-items:start; }
+.news-article p, .news-article address { margin-block:20px; font-size:18px; line-height:1.65; font-style:normal; }
+.news-article h2 { font-size:clamp(36px,4vw,56px); line-height:1.1; }
+.news-article h3 { font-size:30px; margin-top:34px; }
+@media(max-width:760px) {
+ .funding-announcement > a { flex-wrap:wrap; gap:5px 12px; justify-content:flex-start; padding:10px 16px; font-size:12px; }
+ .funding-announcement strong { flex-basis:100%; order:-1; }
+ .news-layout { grid-template-columns:1fr; gap:30px; }
+}

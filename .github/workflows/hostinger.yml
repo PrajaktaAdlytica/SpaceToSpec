@@ -1,0 +1,28 @@
+name: Publish Hostinger site
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build && npm run test:sites
+      - name: Publish compiled site
+        run: |
+          cd dist/client
+          git init -b hostinger
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Deploy source ${GITHUB_SHA}"
+          git -c credential.helper= -c 'credential.helper=!f() { echo username=x-access-token; echo password="$GH_TOKEN"; }; f' push --force "https://github.com/${GITHUB_REPOSITORY}.git" hostinger
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

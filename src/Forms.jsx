@@ -121,7 +121,7 @@ export function FormPage({ type }) {
       <IntakeForm type={type} />
       <aside className="form-aside" data-reveal="right">
         {type === 'pilot' ? <><Art kind="intake" /><h3>Prepare for a one-catalog evaluation.</h3><ul className="check-list">{requiredRecords.map(item => <li key={item}><CheckCircle size={17} aria-hidden="true" />{item}</li>)}</ul><Action item={['Read the evaluation scorecard', '/resources/evaluation-scorecard']} /></>
-          : type === 'contact' ? <><Art kind="studio" /><h3>Scoping an evaluation?</h3><p>Include the catalog, baseline, budget owner and reviewer in the pilot intake.</p><Action item={['Request a paid pilot','/pilot']} /></>
+          : type === 'contact' ? <><Art kind="studio" /><h3>SpaceToSpec in Czechia</h3><address>Rožmberská 556<br />198 00  Praha<br />CZECHIA</address><p aria-disabled="true">hello@spacetospec.com</p><h3>Scoping an evaluation?</h3><p>Include the catalog, baseline, budget owner and reviewer in the pilot intake.</p><Action item={['Request a paid pilot','/pilot']} /></>
           : <><Art kind="review" /><h3>Start from the evidence.</h3><p>The fictional reviewer note links each proposed change to its source and rule.</p><Action item={['Open the annotated example','/resources/annotated-example']} /></>}
       </aside>
     </div></section>

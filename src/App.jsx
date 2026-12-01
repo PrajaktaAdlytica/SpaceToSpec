@@ -8,6 +8,7 @@ import { DetailPage, ExamplePage, LegalPage, NotFound, PricingPage, ResourcesPag
 import { audiences, casePath, examplePath, openPath, pages, products, scorePath } from './content.mjs';
 import { cases } from './records.mjs';
 import { track } from './storage.mjs';
+import { FundingAnnouncement, NewsPage } from './News';
 import './styles.css';
 import './site.css';
 import './refinement.css';
@@ -20,6 +21,7 @@ const details = product || audience || pages[path];
 const caseRecord = path === casePath ? cases.partition : path === openPath ? cases.incomplete : null;
 
 function currentPage(motionOff) {
+  if (path === '/news' || path === '/news/redqueen-fund-investment') return <NewsPage article={path !== '/news'} />;
   if (home) return <MotionHome motionOff={motionOff} />;
   if (caseRecord) return <CaseWorkbench record={caseRecord} />;
   if (path === '/demo') return <DemoIndex />;
@@ -66,7 +68,7 @@ export function App() {
   return <div className="site" id="page-top" ref={site} data-motion={motionOff ? 'off' : 'on'}>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <Header motionOff={motionOff} setMotionOff={setMotionOff} />
-    <main id="main-content" tabIndex={-1}>{currentPage(motionOff)}</main>
+    <main id="main-content" tabIndex={-1}><FundingAnnouncement />{currentPage(motionOff)}</main>
     <Footer />
   </div>;
 }

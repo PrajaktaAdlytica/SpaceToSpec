@@ -34,7 +34,7 @@ function ReviewPanel({ record, review, onRecord, onReset }) {
     <div className="review-heading"><div><p className="eyebrow">Reviewer decision</p><h2>{record.reviewer}</h2><p>{record.role}</p></div><Chip tone={review?.kind === 'reviewed' ? 'matcha' : 'peach'}>{status}</Chip></div>
     <div className="review-details">
       <div><strong>Evidence gap</strong><p>{review?.kind === 'reviewed' ? 'No unresolved evidence gap recorded in the reviewed example.' : record.gap}</p></div>
-      <div><strong>Decision history</strong><p aria-live="polite">{review ? `${status} ${new Intl.DateTimeFormat('en', {dateStyle:'medium'}).format(new Date(review.date))}` : 'No decision recorded for this example.'}</p>{review?.note && <p>{review.note}</p>}</div>
+      <div><strong>Decision history</strong><p aria-live="polite">{review ? `${status} ${new Intl.DateTimeFormat('cs-CZ', {dateStyle:'medium'}).format(new Date(review.date))}` : 'No decision recorded for this example.'}</p>{review?.note && <p>{review.note}</p>}</div>
     </div>
     {!isOpen && <label className="decision-check"><input type="checkbox" checked={acknowledged} onChange={(event) => setAcknowledged(event.target.checked)} />I inspected the fictional drawing, catalog rule and installation constraint for this comparison.</label>}
     <label className="decision-reason">Follow-up reason<select value={reason} onChange={(event) => setReason(event.target.value)}>
@@ -56,7 +56,7 @@ function ReviewPanel({ record, review, onRecord, onReset }) {
 export function PrintRecord({ data }) {
   return <div className="record-print">
     <p><strong>{data.label}</strong></p><h1>{data.title} · {data.status}</h1><p>{data.id} · {data.organization}</p>
-    <p>Prepared {new Intl.DateTimeFormat('en', {dateStyle:'long'}).format(new Date(data.preparedAt))} · {data.reviewer}, {data.reviewerRole}</p>
+    <p>Prepared {new Intl.DateTimeFormat('cs-CZ', {dateStyle:'long'}).format(new Date(data.preparedAt))} · {data.reviewer}, {data.reviewerRole}</p>
     <h2>Source references</h2><ul>{data.sources.map(source => <li key={source.id}>{source.id} · {source.title} · {source.version} · {source.date}</li>)}</ul>
     <h2>Finding</h2><p>{data.finding}</p><p>Unresolved evidence: {data.unresolvedGap || 'None recorded in this example'}</p>
     <h2>Component changes</h2>{data.parts.length ? <PartRows /> : <p>Affected quantities pending review.</p>}

@@ -130,7 +130,7 @@ const footerGroups = [
   ['Platform', [['Overview', '/platform'], ...products.map(p => [p.name, p.path])]],
   ['Solutions', [['Solutions overview', '/solutions'], ...audiences.map(a => [a.name, a.path]), ['Pricing', '/pricing']]],
   ['Resources', [['Demo', '/demo'], ['Resources', '/resources'], ...resources.map(r => [r[0],r[2]]), ['Feedback', '/feedback']]],
-  ['Company', [['About', '/about'], ['Contact', '/contact'], ['Trust', '/trust'], ['Sign in', '/sign-in'], ['Privacy', '/privacy'], ['Terms', '/terms']]],
+  ['Company', [['About', '/about'], ['News', '/news'], ['Contact', '/contact'], ['Trust', '/trust'], ['Sign in', '/sign-in'], ['Privacy', '/privacy'], ['Terms', '/terms']]],
 ];
 
 export function Footer() {
@@ -143,7 +143,7 @@ export function Footer() {
       </div>
       <div className="footer-main">
         <div className="footer-brand" data-reveal="left">
-          <Wordmark reversed /><p>Follow a room revision through to the parts order.</p>
+          <Wordmark reversed /><address className="company-address">Rožmberská 556<br />198 00  Praha<br />CZECHIA</address><p className="company-email" aria-disabled="true">hello@spacetospec.com</p><p>Follow a room revision through to the parts order.</p>
           <div className="footer-shortcuts"><Action item={demo} /><Action item={pilot} primary light /></div>
         </div>
         {footerGroups.map(([group, links]) => <nav aria-label={`Footer ${group}`} key={group} className="footer-group" data-reveal="up"><h2><RouteIcon href={group === 'Company' ? '/about' : `/${group.toLowerCase()}`} />{group}</h2>{links.map(([label,href]) => <a key={href} href={href}><RouteIcon href={href} size={14} /><span>{label}</span></a>)}</nav>)}
@@ -233,7 +233,7 @@ export function Art({ kind, compact = false, priority = false }) {
     </>}
     {kind === 'pricing' && <>
       <figcaption><FileText size={17} aria-hidden="true" />Commercial scope</figcaption>
-      <div className="record-lines"><div><span>Paid evaluation</span><strong>Scoped quote</strong></div><div><span>Annual dealer-group license</span><strong>$30,000 hypothesis</strong></div><div><span>Catalog publishing</span><strong>Quoted separately</strong></div></div>
+      <div className="record-lines"><div><span>Paid evaluation</span><strong>Scoped quote</strong></div><div><span>Annual dealer-group license</span><strong>30 000 CZK hypothesis</strong></div><div><span>Catalog publishing</span><strong>Quoted separately</strong></div></div>
     </>}
     {kind === 'score' && <>
       <figcaption><ClipboardText size={17} aria-hidden="true" />Evaluation protocol</figcaption>
