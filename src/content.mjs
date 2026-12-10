@@ -161,6 +161,7 @@ export const pages = {
     ['Understand preview data use.', 'The public preview contains fictional records. Optional event tracking excludes case records, contact details and form text.', 'privacy', ['Read privacy information', '/privacy']],
   ] },
   '/feedback': { name: 'Feedback', title: 'Tell us what you would check next.', intro: 'Which change would your team catch in its current workflow? Which evidence would you need to act?', visual: 'review', primary: ['Submit walkthrough feedback', '#feedback-form'] },
+  '/team': { name: 'Team', intro: 'Meet the people behind the furniture specification.' },
   '/about': { name: 'About', title: 'Make room revisions easier to review.', intro: 'Our goal is to help specifiers and design teams put versioned plans, approved catalog rules and reviewed changes into a usable record. SpaceToSpec is at the evaluation planning stage.', visual: 'office', primary: ['Contact SpaceToSpec', '/contact'], sections: [
     ['Our vision.', 'Help office furniture manufacturers and dealers specify compatible products for a real floor plan, and see what needs to change when the room layout changes.', 'plan'],
     ['Our mission.', 'Put source evidence beside the suggested parts list, so specifiers know what is supported and where a measurement or catalog rule still needs confirmation.', 'workflow'],

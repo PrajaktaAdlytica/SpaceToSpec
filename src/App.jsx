@@ -1,3 +1,4 @@
+import { HomeTeam, TeamPage } from './Team';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { mountReveals } from './reveals';
 import { MotionHome } from './MotionHome';
@@ -22,7 +23,8 @@ const caseRecord = path === casePath ? cases.partition : path === openPath ? cas
 
 function currentPage(motionOff) {
   if (path === '/news' || path === '/news/redqueen-fund-investment') return <NewsPage article={path !== '/news'} />;
-  if (home) return <MotionHome motionOff={motionOff} />;
+  if (home) return <><MotionHome motionOff={motionOff} /><HomeTeam /></>;
+  if (path === '/team') return <TeamPage />;
   if (caseRecord) return <CaseWorkbench record={caseRecord} />;
   if (path === '/demo') return <DemoIndex />;
   if (path === '/demo/buyer-account') return <BuyerAccount />;

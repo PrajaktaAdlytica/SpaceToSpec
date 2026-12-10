@@ -130,7 +130,7 @@ const footerGroups = [
   ['Platform', [['Overview', '/platform'], ...products.map(p => [p.name, p.path])]],
   ['Solutions', [['Solutions overview', '/solutions'], ...audiences.map(a => [a.name, a.path]), ['Pricing', '/pricing']]],
   ['Resources', [['Demo', '/demo'], ['Resources', '/resources'], ...resources.map(r => [r[0],r[2]]), ['Feedback', '/feedback']]],
-  ['Company', [['About', '/about'], ['News', '/news'], ['Contact', '/contact'], ['Trust', '/trust'], ['Sign in', '/sign-in'], ['Privacy', '/privacy'], ['Terms', '/terms']]],
+  ['Company', [['About', '/about'], ['Team', '/team/'], ['News', '/news'], ['Contact', '/contact'], ['Trust', '/trust'], ['Sign in', '/sign-in'], ['Privacy', '/privacy'], ['Terms', '/terms']]],
 ];
 
 export function Footer() {
